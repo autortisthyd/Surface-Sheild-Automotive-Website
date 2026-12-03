@@ -1,0 +1,15 @@
+name	status	version	update
+all-in-one-seo-pack	active	5.0.6.1	none
+fluent-smtp	active	2.4.5	none
+hostinger-easy-onboarding	active	3.0.1	unavailable
+hostinger-reach	active	1.8.4	unavailable
+hostinger	active	3.0.78	unavailable
+litespeed-cache	active	7.9.4	none
+google-site-kit	active	1.192.0	none
+wpforms-lite	active	2.0.5.2	none
+wp-mail-smtp	active	4.10.5	none
+wordpress-seo	inactive	28.9	none
+hostinger-preview-domain	must-use	1.4.0	
+hostinger-auto-updates	must-use	1.0.10	
+keep-uncategorized-out-of-google	must-use		
+plugin-change-log	must-use		
