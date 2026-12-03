@@ -1,0 +1,241 @@
+{
+  "brand": "SURFACE SHIELD AUTOMOTIVE",
+  "tagline": "Paint protection film and surface protection coatings",
+  "products": [
+    {
+      "id": "shadow",
+      "label": "Shadow",
+      "compare": "Matte appearance + protection",
+      "code": "SS-01",
+      "name": "SHADOW",
+      "series": "Matte PPF",
+      "blurb": "A premium matte-finish PPF designed to protect the vehicle while giving it a distinctive stealth appearance.",
+      "appearance": "Stealth / Matte",
+      "warranty": 5,
+      "ideal": "Luxury cars, sports cars, performance vehicles and customers looking for a matte transformation.",
+      "benefits": [
+        "Matte finish",
+        "Paint protection",
+        "Scratch resistance",
+        "UV protection",
+        "Road-debris protection",
+        "Premium appearance"
+      ],
+      "accent": "#b7a6ff",
+      "finish": { "color": "#b00d18", "metalness": 0.08, "roughness": 0.87, "clearcoat": 0.09, "clearcoatRoughness": 0.75 },
+      "specs": [
+        { "label": "Finish", "value": "Matte", "unit": "" },
+        { "label": "Warranty", "value": "5", "unit": "yr" }
+      ]
+    },
+    {
+      "id": "titan",
+      "label": "Titan",
+      "compare": "Everyday protection + value",
+      "code": "SS-02",
+      "name": "TITAN",
+      "series": "Everyday Protection",
+      "blurb": "A reliable PPF designed for everyday vehicle protection while maintaining the original appearance of the paint.",
+      "appearance": "Clear / Original paint appearance",
+      "warranty": 5,
+      "ideal": "Daily-driven cars, SUVs, family vehicles and customers looking for practical and reliable protection.",
+      "benefits": [
+        "Clear finish",
+        "Stone-chip protection",
+        "Scratch resistance",
+        "UV protection",
+        "Everyday paint protection"
+      ],
+      "accent": "#8dffc9",
+      "finish": { "color": "#b00d18", "metalness": 0.22, "roughness": 0.43, "clearcoat": 0.51, "clearcoatRoughness": 0.17 },
+      "specs": [
+        { "label": "Finish", "value": "Clear", "unit": "" },
+        { "label": "Warranty", "value": "5", "unit": "yr" }
+      ]
+    },
+    {
+      "id": "apex",
+      "label": "Apex",
+      "compare": "Premium clear protection + premium finish",
+      "code": "SS-03",
+      "name": "APEX",
+      "series": "Premium Clear PPF",
+      "blurb": "A high-end clear PPF for customers who want premium protection while keeping the original appearance of the vehicle.",
+      "appearance": "Premium clear / High optical clarity",
+      "warranty": 7,
+      "ideal": "Luxury vehicles, performance cars, premium SUVs and high-value vehicles.",
+      "benefits": [
+        "High optical clarity",
+        "Premium finish",
+        "Stone-chip protection",
+        "Scratch resistance",
+        "UV protection",
+        "Long-term paint preservation"
+      ],
+      "accent": "#ffd79b",
+      "finish": { "color": "#b00d18", "metalness": 0.11, "roughness": 0.05, "clearcoat": 0.93, "clearcoatRoughness": 0.0 },
+      "specs": [
+        { "label": "Finish", "value": "Premium clear", "unit": "" },
+        { "label": "Warranty", "value": "7", "unit": "yr" }
+      ]
+    },
+    {
+      "id": "hydro",
+      "label": "Hydro",
+      "compare": "Premium protection + hydrophobic performance",
+      "code": "SS-04",
+      "name": "HYDRO",
+      "series": "Hydrophobic Premium PPF",
+      "blurb": "A premium hydrophobic PPF combining paint protection with water and dirt-repellent properties for easier maintenance.",
+      "appearance": "Premium clear / Hydrophobic finish",
+      "warranty": 10,
+      "ideal": "Luxury cars, premium SUVs, performance vehicles and customers looking for premium protection with easier maintenance.",
+      "benefits": [
+        "Hydrophobic surface",
+        "Premium clear finish",
+        "Water repellency",
+        "Easier cleaning",
+        "Contaminant resistance",
+        "Paint protection"
+      ],
+      "accent": "#7fd8ff",
+      "finish": { "color": "#b00d18", "metalness": 0.14, "roughness": 0.09, "clearcoat": 0.87, "clearcoatRoughness": 0.01 },
+      "specs": [
+        { "label": "Finish", "value": "Hydrophobic", "unit": "" },
+        { "label": "Warranty", "value": "10", "unit": "yr" }
+      ]
+    },
+    {
+      "id": "chroma",
+      "label": "Chroma",
+      "compare": "Colour transformation + protection",
+      "code": "SS-05",
+      "name": "CHROMA",
+      "series": "Colour PPF",
+      "blurb": "A colour PPF that transforms the appearance of a vehicle while providing a protective layer over the original paint.",
+      "appearance": "Colour finish",
+      "warranty": 5,
+      "ideal": "Sports cars, luxury vehicles, enthusiast cars and customers looking for colour change with protection.",
+      "benefits": [
+        "Colour transformation",
+        "Paint protection",
+        "Premium finish",
+        "Scratch resistance",
+        "Road-debris protection",
+        "Multiple colour options"
+      ],
+      "accent": "#ff9bd0",
+      "paint": "#1d4ed8",
+      "finish": { "color": "#1d4ed8", "metalness": 0.93, "roughness": 0.05, "clearcoat": 0.51, "clearcoatRoughness": 0.0 },
+      "specs": [
+        { "label": "Finish", "value": "Colour", "unit": "" },
+        { "label": "Warranty", "value": "5", "unit": "yr" }
+      ]
+    }
+  ],
+  "coatings": [
+    {
+      "id": "ceramicx",
+      "label": "CeramicX",
+      "compare": "Paint protection",
+      "code": "SP-01",
+      "name": "CERAMICX",
+      "series": "Paint",
+      "blurb": "Advanced ceramic protection for suitable painted surfaces: it enhances gloss, adds hydrophobic performance and makes the surface easier to maintain.",
+      "warranty": 5,
+      "accent": "#ffd79b",
+      "finish": { "color": "#b00d18", "metalness": 0.85, "roughness": 0.16, "clearcoat": 1.0, "clearcoatRoughness": 0.02 },
+      "benefits": [
+        "Gloss enhancement",
+        "Hydrophobic protection",
+        "UV protection",
+        "Contaminant resistance",
+        "Easier cleaning"
+      ],
+      "suitable": [
+        "Automotive paint",
+        "Vehicle painted surfaces",
+        "Suitable painted objects",
+        "Other compatible painted surfaces"
+      ]
+    },
+    {
+      "id": "visionshield",
+      "label": "VisionShield",
+      "compare": "Glass protection",
+      "code": "SP-02",
+      "name": "VISIONSHIELD",
+      "series": "Glass",
+      "blurb": "Advanced glass protection that creates a hydrophobic barrier, helping repel rain, water and road contaminants for improved visibility and easier cleaning.",
+      "warranty": 2,
+      "accent": "#7fd8ff",
+      "finish": { "color": "#0d1519", "metalness": 0.0, "roughness": 0.04, "clearcoat": 1.0, "clearcoatRoughness": 0.02, "opacity": 0.42 },
+      "benefits": [
+        "Water repellency",
+        "Improved wet-weather visibility",
+        "Easier cleaning",
+        "Reduced water spots",
+        "Contaminant resistance"
+      ],
+      "suitable": [
+        "Automotive glass",
+        "Windshields",
+        "Windows",
+        "Other suitable glass surfaces",
+        "Compatible glass objects"
+      ]
+    },
+    {
+      "id": "fabricarmor",
+      "label": "FabricArmor",
+      "compare": "Fabric protection",
+      "code": "SP-03",
+      "name": "FABRICARMOR",
+      "series": "Fabric",
+      "blurb": "Protective ceramic coating that helps protect suitable fabric surfaces against water, spills, stains and everyday contamination.",
+      "warranty": 2,
+      "accent": "#8dffc9",
+      "finish": { "color": "#2b3138", "metalness": 0.0, "roughness": 0.95, "clearcoat": 0.10, "clearcoatRoughness": 0.80 },
+      "benefits": [
+        "Water repellency",
+        "Stain resistance",
+        "Easier cleaning",
+        "Protection against everyday spills"
+      ],
+      "suitable": [
+        "Car seats",
+        "Vehicle interiors",
+        "Fabric upholstery",
+        "Carpets",
+        "Other suitable fabric surfaces",
+        "Compatible fabric objects"
+      ]
+    },
+    {
+      "id": "metalguard",
+      "label": "MetalGuard",
+      "compare": "Metal protection",
+      "code": "SP-04",
+      "name": "METALGUARD",
+      "series": "Metal",
+      "blurb": "Protective ceramic coating for suitable metal surfaces, helping reduce contamination, oxidation and environmental exposure.",
+      "warranty": 2,
+      "accent": "#b7a6ff",
+      "finish": { "color": "#b3b9bf", "metalness": 1.0, "roughness": 0.30, "clearcoat": 0.35, "clearcoatRoughness": 0.28 },
+      "benefits": [
+        "Surface protection",
+        "Water repellency",
+        "Contaminant repellency",
+        "Easier cleaning",
+        "Oxidation resistance"
+      ],
+      "suitable": [
+        "Automotive metal components",
+        "Vehicle metal surfaces",
+        "Metal fixtures",
+        "Suitable metal objects",
+        "Other compatible metal surfaces"
+      ]
+    }
+  ]
+}
